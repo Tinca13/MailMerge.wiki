@@ -9,3 +9,21 @@ Imamo Excel tabelo s podatki (ime, priimek, e-mail, datum rojstva …). Te podat
 **Poslati e-mail** – na e-naslov iz Excel tabele je treba poslati e-sporočilo, ki vsebuje ustrezen PDF kot priponko.
 
 Gre torej za avtomatizacijo procesa množičnega ustvarjanja dokumentov, izvoza in pošiljanja e-pošte, pri čemer se podatki vzamejo iz Excel tabele in združijo z Word predlogo.
+
+# Rešitev
+
+**1. Priprava Excela**
+
+V Excelu imej tabelo z glavo stolpcev: Ime, Priimek, Email, Datum rojstva, ipd.
+
+Pomembno: prva vrstica naj bodo naslovi stolpcev (npr. “Ime”, “Priimek”, “Email”), ker jih bo Word uporabil kot polja.
+
+**2. Priprava Word predloge**
+
+Odpri Word in naloži predlogo potrdila.
+
+Pojdi na Mailings (Pošiljanje) → Start Mail Merge (Začni spajanje) → Letters (Pisma).
+
+Klikni Select Recipients (Izberi prejemnike) → Use an Existing List (Uporabi obstoječi seznam) → izberi svoj Excel.
+
+Nato vstavi polja: Insert Merge Field → izberi npr. «Ime», «Priimek», «Datum rojstva» … kjer želiš, da se prikažejo v dokumentu.
