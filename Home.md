@@ -27,3 +27,16 @@ Pojdi na Mailings (Pošiljanje) → Start Mail Merge (Začni spajanje) → Lette
 Klikni Select Recipients (Izberi prejemnike) → Use an Existing List (Uporabi obstoječi seznam) → izberi svoj Excel.
 
 Nato vstavi polja: Insert Merge Field → izberi npr. «Ime», «Priimek», «Datum rojstva» … kjer želiš, da se prikažejo v dokumentu.
+
+**3. Priprava Modula**
+
+Pojdi v Alt+F11 → Insert → Module.
+
+Prilepi mojo kodo (shranjeno na GitHub).
+
+Shranjeno makro poženeš z Alt+F8 → izberi makro → Run.
+
+Makro nato avtomatsko:
+✔️ generira posamezne dokumente,
+✔️ izvozi PDF-je v mapo,
+✔️ in jih pošlje na e-pošto iz Excela.
